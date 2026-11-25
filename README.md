@@ -6,9 +6,9 @@ I'm a software developer moving into cybersecurity, targeting SOC analyst and Ap
 Build practical security skills and earn the Cisco CCST Cybersecurity certification, then progress toward SOC Level 1 and an analyst role.
 
 ## Background
-- Software developer since 2022 (Vue/Nuxt, .NET, SQL, AWS, CI/CD)
-- Security-related work already in my dev role: secure data storage, encryption, logging and monitoring
-- Forensic science degree, which gives me an investigative, evidence-first mindset
+- Software developer since 2022 (C#, .NET, Vue/Nuxt, React, SQL, AWS, CI/CD).
+- Security-related work already in my dev role: secure data storage, encryption, logging and monitoring.
+- Forensic science degree, which gives me an investigative, evidence-first mindset.
 
 ## Progress
 
